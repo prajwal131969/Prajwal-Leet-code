@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0014-longest-common-prefix) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Divide and Conquer
 |  |
@@ -30,4 +31,12 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0001-two-sum) |
+## String
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0014-longest-common-prefix) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
