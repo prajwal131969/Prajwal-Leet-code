@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0001-two-sum) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Divide and Conquer
 |  |
@@ -25,4 +26,8 @@
 |  |
 | ------- |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
