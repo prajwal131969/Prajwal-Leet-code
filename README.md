@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0027-remove-element) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Divide and Conquer
 |  |
@@ -44,4 +45,5 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0027-remove-element) |
 <!---LeetCode Topics End-->
