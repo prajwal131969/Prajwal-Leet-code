@@ -9,6 +9,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0035-search-insert-position) |
+| [0349-intersection-of-two-arrays](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0349-intersection-of-two-arrays) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Divide and Conquer
 |  |
@@ -34,6 +35,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0001-two-sum) |
+| [0349-intersection-of-two-arrays](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0349-intersection-of-two-arrays) |
 ## String
 |  |
 | ------- |
@@ -47,8 +49,14 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0027-remove-element) |
+| [0349-intersection-of-two-arrays](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0349-intersection-of-two-arrays) |
 ## Binary Search
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0035-search-insert-position) |
+| [0349-intersection-of-two-arrays](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0349-intersection-of-two-arrays) |
+## Sorting
+|  |
+| ------- |
+| [0349-intersection-of-two-arrays](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0349-intersection-of-two-arrays) |
 <!---LeetCode Topics End-->
