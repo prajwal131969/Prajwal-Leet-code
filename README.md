@@ -42,6 +42,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0014-longest-common-prefix) |
+| [1903-largest-odd-number-in-string](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/1903-largest-odd-number-in-string) |
 ## Trie
 |  |
 | ------- |
@@ -66,9 +67,14 @@
 |  |
 | ------- |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
+| [1903-largest-odd-number-in-string](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/1903-largest-odd-number-in-string) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
+## Math
+|  |
+| ------- |
+| [1903-largest-odd-number-in-string](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/1903-largest-odd-number-in-string) |
 <!---LeetCode Topics End-->
