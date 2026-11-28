@@ -10,6 +10,7 @@
 | [0027-remove-element](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0035-search-insert-position) |
 | [0349-intersection-of-two-arrays](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0349-intersection-of-two-arrays) |
+| [2335-minimum-amount-of-time-to-fill-cups](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Divide and Conquer
 |  |
@@ -59,4 +60,13 @@
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0349-intersection-of-two-arrays) |
+| [2335-minimum-amount-of-time-to-fill-cups](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
+## Greedy
+|  |
+| ------- |
+| [2335-minimum-amount-of-time-to-fill-cups](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2335-minimum-amount-of-time-to-fill-cups](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 <!---LeetCode Topics End-->
