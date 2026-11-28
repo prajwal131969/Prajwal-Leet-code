@@ -44,6 +44,7 @@
 | [0014-longest-common-prefix](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0014-longest-common-prefix) |
 | [1903-largest-odd-number-in-string](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/1903-largest-odd-number-in-string) |
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
+| [2027-minimum-moves-to-convert-string](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/2027-minimum-moves-to-convert-string) |
 ## Trie
 |  |
 | ------- |
@@ -70,6 +71,7 @@
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1903-largest-odd-number-in-string](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/1903-largest-odd-number-in-string) |
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
+| [2027-minimum-moves-to-convert-string](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/2027-minimum-moves-to-convert-string) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 ## Heap (Priority Queue)
 |  |
