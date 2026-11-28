@@ -11,6 +11,7 @@
 | [0035-search-insert-position](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0035-search-insert-position) |
 | [0349-intersection-of-two-arrays](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0349-intersection-of-two-arrays) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Divide and Conquer
@@ -64,6 +65,7 @@
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/0349-intersection-of-two-arrays) |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 ## Greedy
 |  |
@@ -72,6 +74,7 @@
 | [1903-largest-odd-number-in-string](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/1903-largest-odd-number-in-string) |
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 | [2027-minimum-moves-to-convert-string](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/2027-minimum-moves-to-convert-string) |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 ## Heap (Priority Queue)
 |  |
@@ -81,4 +84,8 @@
 |  |
 | ------- |
 | [1903-largest-odd-number-in-string](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/1903-largest-odd-number-in-string) |
+## Counting Sort
+|  |
+| ------- |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/prajwal131969/Prajwal-Leet-code/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 <!---LeetCode Topics End-->
